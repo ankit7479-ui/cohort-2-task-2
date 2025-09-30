@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+   
+}
+.body{
+    height: 100%;
+    width: 100%;
+    background-image: url(./car.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2222225e;
+    padding: 20px 30px;
+}
+
+.logo{
+    font-family: cursive;
+    color: aliceblue;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.menu{
+    display: flex;
+    gap: 35px;
+}
+
+.menu a{
+    color: aliceblue;
+    text-decoration: none;  
+    font-size: 20px; 
+    font-family: cursive;     
+}
+
+.menu a:hover {
+      color: #000000;  
+}
+
+.hero {
+    font-family: cursive;
+    display: flex;
+    flex-direction: column;     
+    justify-content: flex-start;  
+    align-items: center;         
+    height: 100vh;               
+    text-align: center;          
+    color: rgb(255, 255, 255);
+    gap: 40px;  
+    padding-top: 80px;                 
+}
+
+
+.hero p{
+    color: rgb(23, 130, 230);
+    margin-left: 50px;
+    margin-right: 50px;
+    padding-left: 30px;
+    padding-right: 50px;
+    font-size:  50px;
+}
+
+.button{
+    padding: 10px 20px;
+    font-size: 20px;
+    border: 3px solid rgb(255, 255, 255);
+    color: aliceblue;
+    border-radius: 50px;
+    background-color: rgba(143, 91, 12, 0.677);
+    cursor: pointer;
+    font-family: cursive;
+}
+
+.button:hover{
+    background-color: rgba(255, 255, 255, 0.477);
+    color: black;
+    border-color: black;
+}
